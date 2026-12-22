@@ -21,3 +21,7 @@ PixelMagic provides an accessible platform for editing images directly through a
 ---
 
 **Website:** https://pixelmagic318.netlify.app
+
+## Project Preview
+
+![PixelMagic Homepage](4.png)
